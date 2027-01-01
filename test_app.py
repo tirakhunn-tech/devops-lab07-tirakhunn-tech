@@ -2,6 +2,7 @@ import pytest
 
 from app import add, chunk, divide, multiply, power, square, subtract
 
+
 def test_add():
     assert add(2, 3) == 5
 
