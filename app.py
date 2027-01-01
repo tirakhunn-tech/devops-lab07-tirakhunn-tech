@@ -1,3 +1,6 @@
+from itertools import batched
+
+
 def add(a, b):
     return a + b
 
@@ -18,3 +21,7 @@ def divide(a, b):
 
 def power(a, b):
     return a**b
+
+
+def chunk(items, size):
+    return [list(group) for group in batched(items, size)]
