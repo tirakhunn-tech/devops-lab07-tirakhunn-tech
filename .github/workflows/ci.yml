@@ -1,5 +1,13 @@
 name: CI
-on: [push, pull_request]
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "**.md" # แก้แค่เอกสารไม่ต้องรัน
+  pull_request:
+    branches: [main]
+  workflow_dispatch: # ปุ่ม Run workflow
+
 jobs:
   lint:
     runs-on: ubuntu-latest
