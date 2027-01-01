@@ -1,6 +1,6 @@
 import pytest
 
-from app import add, chunk, divide, multiply, power, subtract
+from app import add, chunk, divide, multiply, power, subtract, square
 
 
 def test_add():
@@ -33,4 +33,4 @@ def test_chunk():
 
 
 def test_square():
-    assert app.square(4) == 16
+    assert square(4) == 16
